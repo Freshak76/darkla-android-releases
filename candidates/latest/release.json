@@ -2,19 +2,19 @@
   "schema_version": 1,
   "distribution": "darkla-candidate",
   "application_id": "app.darkla.mobile",
-  "version_code": 12,
-  "version_name": "1.0.0-beta.12",
+  "version_code": 13,
+  "version_name": "1.0.0-beta.13",
   "signing_certificate_sha256": "4ab9a41515c729b0caddf4fc1fb5172017f381e2ab7a3c83e3403602982622e8",
-  "source_commit": "87fac109dbeda812c83b154e2fda8ae3a210430e",
+  "source_commit": "8e6cbfa333dc159b0a9d1c5ac6c0faf439837256",
   "candidate": {
     "workflow": "Android release candidate",
-    "run_id": 33964111797,
-    "artifact_name": "darkla-android-candidate-87fac109dbeda812c83b154e2fda8ae3a210430e"
+    "run_id": 46179105351,
+    "artifact_name": "darkla-android-candidate-8e6cbfa333dc159b0a9d1c5ac6c0faf439837256"
   },
   "artifact": {
-    "filename": "darkla-android-1.0.0-beta.12-12.apk",
-    "size_bytes": 5883890,
-    "sha256": "e9e0cf9769d4a7348dd7d580885a264414f8d9b5e4fc78c539da63600a0c6a84",
-    "url": "https://raw.githubusercontent.com/Freshak76/darkla-android-releases/main/candidates/android-v1.0.0-beta.12/darkla-android-1.0.0-beta.12-12.apk"
+    "filename": "darkla-android-1.0.0-beta.13-13.apk",
+    "size_bytes": 6390178,
+    "sha256": "ea3cefe944d0d67d4418e4eedc41929311664b5ab283bca7cc4a376bf31ab48c",
+    "url": "https://raw.githubusercontent.com/Freshak76/darkla-android-releases/main/candidates/android-v1.0.0-beta.13/darkla-android-1.0.0-beta.13-13.apk"
   }
 }
